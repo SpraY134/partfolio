@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Портфоліо Кирила</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.side {
+  position: fixed;
+  top: 0;
+  width: 18%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.25;
+  z-index: -1;
+}
+
+.left {
+  left: 0;
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=60");
+}
+
+.right {
+  right: 0;
+  background-image: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60");
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  background: #111827;
+  border-bottom: 1px solid #1f2937;
+}
+
+.container {
+  width: 60%;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: #111827;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+}
+
+h2 {
+  color: #60a5fa;
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #1f2937;
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="side left"></div>
+<div class="side right"></div>
+
+<header>
+  <h1>Кирило Аранцев</h1>
+  <p>Портфоліо учня 11 класу</p>
+</header>
+
+<div class="container">
+
+<section>
+  <h2>Про мене</h2>
+  <p>
+    Мене звати Кирило, я учень 11 класу. Я цікавлюся інформаційними технологіями та програмуванням, а також люблю створювати власні проєкти. Поступово вивчаю HTML, C# , JavaScript і Python, пробую себе в розробці сайтів та простих програм.
+    Мені подобається не лише писати код, а й розуміти логіку його роботи, знаходити ефективне рішення та покращувати свої навички через практику.
+    У майбутньому планую розвиватися в IT-сфері, вдосконалювати свої знання та брати участь у створенні корисних і сучасних цифрових рішень.
+  </p>
+</section>
+
+<section>
+  <h2>Навички</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>C#</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>Логіка</span>
+    <span>Алгоритми</span>
+  </div>
+</section>
+
+<section>
+  <h2>Цілі</h2>
+  <p>
+    Я прагну розвиватися у сфері інформаційних технологій, вдосконалювати свої навички програмування, працювати над складнішими проєктами та здобувати практичний досвід. Також хочу навчитися створювати якісні та корисні цифрові продукти, які можуть мати реальне застосування
+  </p>
+</section>
+
+<section>
+  <h2>Контакти</h2>
+  <p>Email: arancevkirill@gmail.com</p>
+  <p>Telegram: @Spray_7</p>
+
+  <button onclick="alert('Дякую за перегляд мого партфоліо!')">
+    Написати мені
+  </button>
+</section>
+
+</div>
+
+<footer>
+  © 2026 Кирило Аранцев | Portfolio
+</footer>
+
+</body>
+</html>
